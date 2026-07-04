@@ -505,6 +505,11 @@ if (WIN32)
     target_compile_definitions(
       freetype PRIVATE DLL_EXPORT)
   endif ()
+elseif (OS2)
+  if (BUILD_SHARED_LIBS)
+    target_compile_definitions(
+      freetype PRIVATE DLL_EXPORT)
+  endif ()
 else ()
   # Windows handles exports with DLL_EXPORT defined above.
   set_target_properties(freetype PROPERTIES

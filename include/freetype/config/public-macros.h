@@ -63,7 +63,7 @@ FT_BEGIN_HEADER
    */
 
   /* Visual C, MinGW, Cygwin */
-#if defined( _WIN32 ) || defined( __CYGWIN__ )
+#if defined( _WIN32 ) || defined( __CYGWIN__ ) || defined( __OS2__ )
 
 #if defined( FT2_BUILD_LIBRARY ) && defined( DLL_EXPORT )
 #define FT_PUBLIC_FUNCTION_ATTRIBUTE  __declspec( dllexport )
