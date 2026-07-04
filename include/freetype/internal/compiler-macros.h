@@ -129,7 +129,7 @@ FT_BEGIN_HEADER
    */
 
   /* Visual C, MinGW, Cygwin */
-#if defined( _WIN32 ) || defined( __CYGWIN__ )
+#if defined( _WIN32 ) || defined( __CYGWIN__ ) || defined( __OS2__ )
 #define FT_INTERNAL_FUNCTION_ATTRIBUTE  /* empty */
 
   /* gcc, clang */
